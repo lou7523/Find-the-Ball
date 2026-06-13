@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1781340593 source:c:\users\kingl\desktop\findball\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<windows.h>
+
